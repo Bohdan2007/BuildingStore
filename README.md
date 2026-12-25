@@ -1,22 +1,26 @@
 # Z-Build Store
 
-Курсовий проєкт: сучасний інтернет-магазин будівельних матеріалів та інструментів.
+Course project: a modern online store for building materials and tools.
 
-## Технології
-* **Backend:** C#, ASP.NET Core MVC
-* **База даних:** PostgreSQL, Entity Framework Core
-* **Frontend:** HTML5, CSS3
+## Technologies
 
-## Основний функціонал
-* Каталог товарів з прив'язкою до категорій
-* Кошик та оформлення замовлення (включає вибір номера поштомату)
-* Панель адміністратора для управління каталогом та обробки замовлень
-* Система відгуків та формування рейтингу товарів
-* Розділення прав доступу (Користувач / Адміністратор)
+- **Backend:** C#, ASP.NET Core MVC
+- **Database:** PostgreSQL, Entity Framework Core
+- **Frontend:** HTML5, CSS3
 
-## Архітектура
-Проєкт побудований з використанням сучасних підходів розробки:
-* Патерн MVC (Model-View-Controller)
-* Repository Pattern для абстрагування роботи з базою даних
-* Dependency Injection (впровадження залежностей)
-* Code-First підхід для генерації бази даних через Entity Framework Core
+## Key Features
+
+- Product catalog with category linking
+- Shopping cart and checkout (including parcel locker selection)
+- Admin panel for catalog management and order processing
+- Review system and product rating calculation
+- Role-based access control (User / Administrator)
+
+## Architecture
+
+The project is built using modern development approaches:
+
+- MVC (Model-View-Controller) pattern
+- Repository pattern for database abstraction
+- Dependency Injection
+- Code-First approach for database generation with Entity Framework Core
